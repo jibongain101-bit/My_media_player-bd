@@ -1,12 +1,3 @@
-# XENO Media Player - সব ফাইল (কপি-পেস্ট)
-
-এই ফাইলটা repo-তে থাকলে GitHub Actions বিল্ডের সময় নিজে থেকে সব ফাইল বানিয়ে নেয়। মোট 17 টা ফাইল।
-
-repo-তে শুধু এই ফাইল আর `.github/workflows/build.yml` রাখলেই APK বিল্ড হবে।
-
-## ফাইলের তালিকা
-
-```
 .gitignore
 build.gradle.kts
 gradle.properties
